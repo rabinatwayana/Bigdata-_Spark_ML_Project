@@ -1,0 +1,175 @@
+2025-11-13 08:42:47,027 | INFO | project_logger | ==============< Program Parameters >===============
+2025-11-13 08:42:47,027 | INFO | project_logger | - Fraction of Data= 3.0
+2025-11-13 08:42:47,027 | INFO | project_logger | - Executor Memory= 8g
+2025-11-13 08:42:47,027 | INFO | project_logger | - Driver Memory= 6g
+2025-11-13 08:42:47,027 | INFO | project_logger | - Number of Executor= 30
+2025-11-13 08:42:47,028 | INFO | project_logger | - Number of cores= 2
+2025-11-13 08:42:47,028 | INFO | project_logger | =================================================
+2025-11-13 08:42:47,030 | INFO | project_logger | Loading training data
+2025-11-13 08:43:19,357 | INFO | project_logger | Total Files:
+2025-11-13 08:43:19,357 | INFO | project_logger | 80000
+2025-11-13 08:43:19,357 | INFO | project_logger | Total Sample Files:
+2025-11-13 08:43:19,357 | INFO | project_logger | 2400
+2025-11-13 08:58:59,361 | INFO | project_logger | Loading test data
+2025-11-13 08:59:03,606 | INFO | project_logger | Total Files:
+2025-11-13 08:59:03,606 | INFO | project_logger | 10000
+2025-11-13 08:59:03,606 | INFO | project_logger | Total Sample Files:
+2025-11-13 08:59:03,606 | INFO | project_logger | 300
+2025-11-13 08:59:04,533 | INFO | project_logger | Loading val data
+2025-11-13 08:59:08,365 | INFO | project_logger | Total Files:
+2025-11-13 08:59:08,365 | INFO | project_logger | 10000
+2025-11-13 08:59:08,365 | INFO | project_logger | Total Sample Files:
+2025-11-13 08:59:08,365 | INFO | project_logger | 300
+2025-11-13 08:59:09,226 | INFO | project_logger | READING FILE completed in 982.196 seconds
+2025-11-13 08:59:09,269 | INFO | project_logger | SplitXYZ takes 0.029958582999825012
+2025-11-13 08:59:09,323 | INFO | project_logger | ReMapClasses takes 0.05337772099937865
+2025-11-13 08:59:09,394 | INFO | project_logger | SpectralIndices takes 0.07176400499974989
+2025-11-13 08:59:10,218 | INFO | project_logger | SplitXYZ takes 0.019908836000468
+2025-11-13 08:59:10,248 | INFO | project_logger | ReMapClasses takes 0.030002589999639895
+2025-11-13 08:59:10,277 | INFO | project_logger | SpectralIndices takes 0.028527662000669807
+2025-11-13 08:59:10,311 | INFO | project_logger | FITTING AND APPLYING FEATURE TRANSFORMATION PIPELINE completed in 1.072 seconds
+2025-11-13 08:59:14,312 | INFO | project_logger | SAVED PREPROCESS PIPELINE IN S3 completed in 4.001 seconds
+2025-11-13 08:59:14,313 | INFO | project_logger | Feature engineering completed successfully!
+2025-11-13 08:59:14,313 | INFO | project_logger | RF model training and evaluation started!
+2025-11-13 09:06:44,313 | INFO | project_logger | RANDOM FOREST MODEL FITTING completed in 449.992 seconds
+2025-11-13 09:08:01,750 | INFO | project_logger | =========== RF MODEL EVALUATION RESULTS ===========
+2025-11-13 09:08:01,751 | INFO | project_logger | Train Accuracy: 0.8149
+2025-11-13 09:08:01,751 | INFO | project_logger | Test Accuracy: 0.7925
+2025-11-13 09:08:01,751 | INFO | project_logger | Feature Importances:
+2025-11-13 09:08:01,789 | INFO | project_logger | X: 0.0322
+2025-11-13 09:08:01,789 | INFO | project_logger | Y: 0.0249
+2025-11-13 09:08:01,790 | INFO | project_logger | Z: 0.0413
+2025-11-13 09:08:01,790 | INFO | project_logger | Red: 0.2998
+2025-11-13 09:08:01,790 | INFO | project_logger | Green: 0.0624
+2025-11-13 09:08:01,790 | INFO | project_logger | Blue: 0.0243
+2025-11-13 09:08:01,790 | INFO | project_logger | Infrared: 0.0148
+2025-11-13 09:08:01,790 | INFO | project_logger | NDVI: 0.2441
+2025-11-13 09:08:01,790 | INFO | project_logger | Brightness: 0.0941
+2025-11-13 09:08:01,790 | INFO | project_logger | Intensity: 0.1622
+2025-11-13 09:08:01,790 | INFO | project_logger | ==========================================
+2025-11-13 09:08:01,790 | INFO | project_logger | RANDOM FOREST MODEL EVALUATION completed in 77.477 seconds
+2025-11-13 09:08:01,790 | INFO | project_logger | RF model training and evaluation completed successfully!
+2025-11-13 09:08:03,125 | INFO | project_logger | SAVE MODEL completed in 1.334 seconds
+2025-11-13 09:08:03,125 | INFO | project_logger | ENTIRE WORKFLOW completed in 1516.095 seconds
+2025-11-13 09:08:03,126 | INFO | project_logger | ============< Entire Workflow TaskMetrics >============
+2025-11-13 09:08:03,169 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 44
+
+Aggregated Spark task metrics:
+numTasks => 4986
+successful tasks => 4966
+speculative tasks => 21
+taskDuration => 18005533 (5.0 h)
+schedulerDelayTime => 28283 (28 s)
+executorRunTime => 17847843 (5.0 h)
+executorCpuTime => 15127017 (4.2 h)
+executorDeserializeTime => 128821 (2.1 min)
+executorDeserializeCpuTime => 61188 (1.0 min)
+resultSerializationTime => 586 (0.6 s)
+jvmGCTime => 633146 (11 min)
+shuffleFetchWaitTime => 157 (0.2 s)
+shuffleWriteTime => 1202 (1 s)
+gettingResultTime => 0 (0 ms)
+resultSize => 65720 (64.2 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 22302387081
+recordsRead => 3182893666
+bytesRead => 531029887178 (494.6 GB)
+recordsWritten => 36974
+bytesWritten => 1747609 (1706.6 KB)
+shuffleRecordsRead => 2204855
+shuffleTotalBlocksFetched => 49536
+shuffleLocalBlocksFetched => 4574
+shuffleRemoteBlocksFetched => 44962
+shuffleTotalBytesRead => 1528176282 (1457.4 MB)
+shuffleLocalBytesRead => 143038617 (136.4 MB)
+shuffleRemoteBytesRead => 1385137665 (1321.0 MB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 1527498964 (1456.7 MB)
+shuffleRecordsWritten => 2204713
+2025-11-13 09:08:03,169 | INFO | project_logger | ============< Entire Workflow StageMetrics >============
+2025-11-13 09:08:03,176 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 44
+
+Aggregated Spark stage metrics:
+numStages => 46
+numTasks => 4966
+elapsedTime => 1481680 (25 min)
+stageDuration => 1466569 (24 min)
+executorRunTime => 17846401 (5.0 h)
+executorCpuTime => 15129464 (4.2 h)
+executorDeserializeTime => 128821 (2.1 min)
+executorDeserializeCpuTime => 63666 (1.1 min)
+resultSerializationTime => 586 (0.6 s)
+jvmGCTime => 633146 (11 min)
+shuffleFetchWaitTime => 157 (0.2 s)
+shuffleWriteTime => 1588 (2 s)
+resultSize => 4640104 (4.4 MB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 22302362249
+recordsRead => 3182893666
+bytesRead => 531018758903 (494.5 GB)
+recordsWritten => 36974
+bytesWritten => 1747609 (1706.6 KB)
+shuffleRecordsRead => 2204713
+shuffleTotalBlocksFetched => 49394
+shuffleLocalBlocksFetched => 4568
+shuffleRemoteBlocksFetched => 44826
+shuffleTotalBytesRead => 1527498964 (1456.7 MB)
+shuffleLocalBytesRead => 143009244 (136.4 MB)
+shuffleRemoteBytesRead => 1384489720 (1320.4 MB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 1527498964 (1456.7 MB)
+shuffleRecordsWritten => 2204713
+
+Average number of active tasks => 12.0
+
+Stages and their duration:
+Stage 0 duration => 936706 (16 min)
+Stage 1 duration => 344 (0.3 s)
+Stage 2 duration => 291 (0.3 s)
+Stage 3 duration => 310 (0.3 s)
+Stage 4 duration => 300 (0.3 s)
+Stage 5 duration => 320 (0.3 s)
+Stage 6 duration => 1094 (1 s)
+Stage 7 duration => 861 (0.9 s)
+Stage 8 duration => 906 (0.9 s)
+Stage 9 duration => 862 (0.9 s)
+Stage 10 duration => 46 (46 ms)
+Stage 11 duration => 2993 (3 s)
+Stage 13 duration => 121 (0.1 s)
+Stage 14 duration => 4851 (5 s)
+Stage 15 duration => 25869 (26 s)
+Stage 16 duration => 23622 (24 s)
+Stage 17 duration => 184 (0.2 s)
+Stage 18 duration => 57115 (57 s)
+Stage 19 duration => 230 (0.2 s)
+Stage 20 duration => 18258 (18 s)
+Stage 21 duration => 127 (0.1 s)
+Stage 22 duration => 21074 (21 s)
+Stage 23 duration => 89 (89 ms)
+Stage 24 duration => 28844 (29 s)
+Stage 25 duration => 116 (0.1 s)
+Stage 26 duration => 31860 (32 s)
+Stage 27 duration => 147 (0.1 s)
+Stage 28 duration => 33798 (34 s)
+Stage 29 duration => 122 (0.1 s)
+Stage 30 duration => 37573 (38 s)
+Stage 31 duration => 181 (0.2 s)
+Stage 32 duration => 46824 (47 s)
+Stage 33 duration => 220 (0.2 s)
+Stage 34 duration => 52510 (53 s)
+Stage 35 duration => 329 (0.3 s)
+Stage 36 duration => 58868 (59 s)
+Stage 37 duration => 583 (0.6 s)
+Stage 38 duration => 66070 (1.1 min)
+Stage 39 duration => 41 (41 ms)
+Stage 40 duration => 10863 (11 s)
+Stage 41 duration => 19 (19 ms)
+Stage 42 duration => 41 (41 ms)
+Stage 43 duration => 23 (23 ms)
+Stage 45 duration => 190 (0.2 s)
+Stage 46 duration => 220 (0.2 s)
+Stage 48 duration => 554 (0.6 s)

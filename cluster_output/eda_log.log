@@ -1,0 +1,276 @@
+==============< Program parameters >=============== 
+- executor memory= 4g
+- driver memory= 4g
+================================================= 
+2025-11-04 10:15:49,000 | INFO | project_logger | DATAFRAME SCHEMA:
+root
+ |-- xyz: array (nullable = true)
+ |    |-- element: double (containsNull = true)
+ |-- Intensity: integer (nullable = true)
+ |-- ReturnNumber: short (nullable = true)
+ |-- NumberOfReturns: short (nullable = true)
+ |-- ScanDirectionFlag: short (nullable = true)
+ |-- EdgeOfFlightLine: short (nullable = true)
+ |-- Classification: short (nullable = true)
+ |-- Synthetic: short (nullable = true)
+ |-- KeyPoint: short (nullable = true)
+ |-- Withheld: short (nullable = true)
+ |-- Overlap: short (nullable = true)
+ |-- ScanAngleRank: float (nullable = true)
+ |-- UserData: short (nullable = true)
+ |-- PointSourceId: integer (nullable = true)
+ |-- GpsTime: double (nullable = true)
+ |-- ScanChannel: short (nullable = true)
+ |-- Red: integer (nullable = true)
+ |-- Green: integer (nullable = true)
+ |-- Blue: integer (nullable = true)
+ |-- Infrared: integer (nullable = true)
+ |-- wkb: binary (nullable = true)
+
+2025-11-04 10:15:53,554 | INFO | project_logger | +--------------------+---------+------------+---------------+-----------------+----------------+--------------+---------+--------+--------+-------+-------------+--------+-------------+--------------------+-----------+-----+-----+-----+--------+--------------------+
+|                 xyz|Intensity|ReturnNumber|NumberOfReturns|ScanDirectionFlag|EdgeOfFlightLine|Classification|Synthetic|KeyPoint|Withheld|Overlap|ScanAngleRank|UserData|PointSourceId|             GpsTime|ScanChannel|  Red|Green| Blue|Infrared|                 wkb|
++--------------------+---------+------------+---------------+-----------------+----------------+--------------+---------+--------+--------+-------+-------------+--------+-------------+--------------------+-----------+-----+-----+-----+--------+--------------------+
+|[440903.948, 6427...|      496|           1|              1|                0|               0|             9|        0|       0|       0|      0|      -13.998|       0|            6|  3.07338073236095E8|          0|55296|51456|46080|   20736|[01 E9 03 00 00 1...|
+|[440904.371, 6427...|      462|           1|              1|                0|               0|             9|        0|       0|       0|      0|      -13.998|       0|            6| 3.073380732427619E8|          0|55040|50944|45824|   20992|[01 E9 03 00 00 8...|
+|[440904.179, 6427...|      476|           1|              1|                0|               0|             9|        0|       0|       0|      0|      -13.998|       0|            6|3.0733807324943006E8|          0|55040|50944|45824|   20992|[01 E9 03 00 00 A...|
+|[736000.003, 6332...|      737|           3|              3|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207864979446E8|          3|18176|23040|21760|   40192|[01 E9 03 00 00 4...|
+|[736000.022, 6332...|     1752|           1|              1|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207865487224E8|          3|15360|18432|18176|   35328|[01 E9 03 00 00 8...|
+|[736000.001, 6332...|      958|           1|              2|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786548746E8|          3|15360|18432|18176|   35072|[01 E9 03 00 00 6...|
+|[736000.017, 6332...|     1656|           1|              2|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786599466E8|          3|15872|19968|19968|   34048|[01 E9 03 00 00 5...|
+|[736000.0, 633247...|      887|           4|              4|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|3.0726207866496485E8|          3|13056|15360|17664|   27904|[01 E9 03 00 00 0...|
+|[736000.018, 6332...|      584|           4|              4|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786650035E8|          3|13312|15872|17664|   27904|[01 E9 03 00 00 C...|
+|[736000.023, 6332...|      342|           2|              2|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786650106E8|          3|12544|14848|15104|   27904|[01 E9 03 00 00 F...|
+|[736000.008, 6332...|     1703|           1|              1|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|  3.07262078665017E8|          3|12544|14848|15104|   27904|[01 E9 03 00 00 7...|
+|[736000.016000000...|      888|           3|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|  3.07262078670073E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 E...|
+|[736000.031, 6332...|      462|           4|              4|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207867007625E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 6...|
+|[736000.031, 6332...|      566|           3|              4|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207867007864E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 6...|
+|[736000.032, 6332...|     1283|           1|              3|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207867008734E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 D...|
+|[736000.026000000...|     1069|           4|              4|                1|               0|             2|        0|       0|       0|      0|         27.0|       7|          600|3.0726207867510915E8|          3|16128|19712|19456|   28672|[01 E9 03 00 00 3...|
+|[736000.023, 6332...|      890|           2|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|3.0726207867515016E8|          3|11776|13824|15104|   25856|[01 E9 03 00 00 F...|
+|[736000.005, 6332...|      587|           3|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|3.0726207868021643E8|          3|25600|30720|25856|   33792|[01 E9 03 00 00 2...|
+|[736000.002, 6332...|      225|           2|              4|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600| 3.072620786802189E8|          3|25600|30720|25856|   33792|[01 E9 03 00 00 D...|
+|[736000.032, 6332...|      444|           2|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600| 3.072620786802197E8|          3|25600|30720|25856|   33792|[01 E9 03 00 00 D...|
++--------------------+---------+------------+---------------+-----------------+----------------+--------------+---------+--------+--------+-------+-------------+--------+-------------+--------------------+-----------+-----+-----+-----+--------+--------------------+
+only showing top 20 rows
+2025-11-04 10:15:53,554 | INFO | project_logger | None
+2025-11-04 10:21:12,439 | INFO | project_logger | NULL/NaN count computation completed in 318.799 seconds
+2025-11-04 10:21:12,440 | INFO | project_logger | Table of NULL/NaN count in datasets:
+Column Name         Null Count
+------------------------------
+xyz                      0
+Intensity                0
+ReturnNumber             0
+NumberOfReturns          0
+ScanDirectionFlag        0
+EdgeOfFlightLine         0
+Classification           0
+Synthetic                0
+KeyPoint                 0
+Withheld                 0
+Overlap                  0
+ScanAngleRank            0
+UserData                 0
+PointSourceId            0
+GpsTime                  0
+ScanChannel              0
+Red                      0
+Green                    0
+Blue                     0
+Infrared                 0
+wkb                      0
+
+2025-11-04 10:23:38,420 | INFO | project_logger | Dropped 0 rows
+2025-11-04 10:23:40,581 | INFO | project_logger | Dataframe schema after checking null values:
+root
+ |-- xyz: array (nullable = false)
+ |    |-- element: double (containsNull = true)
+ |-- Intensity: integer (nullable = false)
+ |-- ReturnNumber: short (nullable = false)
+ |-- NumberOfReturns: short (nullable = false)
+ |-- ScanDirectionFlag: short (nullable = false)
+ |-- EdgeOfFlightLine: short (nullable = false)
+ |-- Classification: short (nullable = false)
+ |-- Synthetic: short (nullable = false)
+ |-- KeyPoint: short (nullable = false)
+ |-- Withheld: short (nullable = false)
+ |-- Overlap: short (nullable = false)
+ |-- ScanAngleRank: float (nullable = false)
+ |-- UserData: short (nullable = false)
+ |-- PointSourceId: integer (nullable = false)
+ |-- GpsTime: double (nullable = false)
+ |-- ScanChannel: short (nullable = false)
+ |-- Red: integer (nullable = false)
+ |-- Green: integer (nullable = false)
+ |-- Blue: integer (nullable = false)
+ |-- Infrared: integer (nullable = false)
+ |-- wkb: binary (nullable = false)
+
+
+2025-11-05 13:39:12,436 | INFO | project_logger | ============< Train Classification Distribution >============
+2025-11-05 13:40:59,918 | INFO | project_logger | Distribution by 'Classification':
+2025-11-05 13:43:09,978 | INFO | project_logger | +--------------+----------+----------+
+|Classification|count     |percentage|
++--------------+----------+----------+
+|1             |41304089  |0.56      |
+|2             |2874741147|38.97     |
+|3             |321598430 |4.36      |
+|4             |317831285 |4.31      |
+|5             |3564108023|48.31     |
+|6             |206239235 |2.8       |
+|9             |38179876  |0.52      |
+|17            |9319932   |0.13      |
+|64            |2840365   |0.04      |
+|65            |805692    |0.01      |
+|66            |248476    |0.0       |
++--------------+----------+----------+
+2025-11-05 13:43:09,979 | INFO | project_logger | ============< Analyze Distribution >============
+2025-11-05 13:43:10,037 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 48
+
+Aggregated Spark task metrics:
+numTasks => 9364
+successful tasks => 9364
+speculative tasks => 0
+taskDuration => 4241768 (1.2 h)
+schedulerDelayTime => 31235 (31 s)
+executorRunTime => 4169300 (1.2 h)
+executorCpuTime => 326492 (5.4 min)
+executorDeserializeTime => 40466 (40 s)
+executorDeserializeCpuTime => 18610 (19 s)
+resultSerializationTime => 767 (0.8 s)
+jvmGCTime => 38937 (39 s)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 105 (0.1 s)
+gettingResultTime => 0 (0 ms)
+resultSize => 6822 (6.7 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 11275309648
+recordsRead => 7377297126
+bytesRead => 1265467376 (1206.8 MB)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 49096
+shuffleTotalBlocksFetched => 9362
+shuffleLocalBlocksFetched => 2666
+shuffleRemoteBlocksFetched => 6696
+shuffleTotalBytesRead => 2854265 (2.7 MB)
+shuffleLocalBytesRead => 306071 (298.9 KB)
+shuffleRemoteBytesRead => 2548194 (2.4 MB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 2854265 (2.7 MB)
+shuffleRecordsWritten => 49096
+2025-11-05 13:43:10,037 | INFO | project_logger | =====================================================
+2025-11-05 13:43:10,037 | INFO | project_logger | Analyszing Distribution of Target Variable: Classification completed in 237.601 seconds
+2025-11-05 13:43:10,040 | INFO | project_logger | ============< Test Classification Distribution >============
+2025-11-05 13:43:15,457 | INFO | project_logger | Distribution by 'Classification':
+2025-11-05 13:43:21,492 | INFO | project_logger | +--------------+---------+----------+
+|Classification|count    |percentage|
++--------------+---------+----------+
+|1             |6433640  |0.67      |
+|2             |391357794|40.49     |
+|3             |41337785 |4.28      |
+|4             |41307407 |4.27      |
+|5             |440195172|45.54     |
+|6             |32237522 |3.34      |
+|9             |11608025 |1.2       |
+|17            |1537520  |0.16      |
+|64            |287055   |0.03      |
+|65            |235537   |0.02      |
+|66            |29155    |0.0       |
++--------------+---------+----------+
+2025-11-05 13:43:21,492 | INFO | project_logger | ============< Analyze Distribution >============
+2025-11-05 13:43:21,498 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 56
+
+Aggregated Spark task metrics:
+numTasks => 1212
+successful tasks => 1212
+speculative tasks => 0
+taskDuration => 461916 (7.7 min)
+schedulerDelayTime => 4411 (4 s)
+executorRunTime => 454471 (7.6 min)
+executorCpuTime => 51199 (51 s)
+executorDeserializeTime => 2909 (3 s)
+executorDeserializeCpuTime => 1948 (2 s)
+resultSerializationTime => 125 (0.1 s)
+jvmGCTime => 6261 (6 s)
+shuffleFetchWaitTime => 2 (2 ms)
+shuffleWriteTime => 78 (78 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 6821 (6.7 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 1458442992
+recordsRead => 966576832
+bytesRead => 167139128 (159.4 MB)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 6275
+shuffleTotalBlocksFetched => 1210
+shuffleLocalBlocksFetched => 192
+shuffleRemoteBlocksFetched => 1018
+shuffleTotalBytesRead => 364753 (356.2 KB)
+shuffleLocalBytesRead => 53338 (52.1 KB)
+shuffleRemoteBytesRead => 311415 (304.1 KB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 364753 (356.2 KB)
+shuffleRecordsWritten => 6275
+2025-11-05 13:43:21,498 | INFO | project_logger | =====================================================
+2025-11-05 13:43:21,501 | INFO | project_logger | Analyszing Distribution of Target Variable: Classification completed in 11.459 seconds
+2025-11-05 13:43:21,503 | INFO | project_logger | ============< Validation Classification Distribution >============
+2025-11-05 13:43:26,441 | INFO | project_logger | Distribution by 'Classification':
+2025-11-05 13:43:31,553 | INFO | project_logger | +--------------+---------+----------+
+|Classification|count    |percentage|
++--------------+---------+----------+
+|1             |4862967  |0.53      |
+|2             |359175756|39.1      |
+|3             |39596346 |4.31      |
+|4             |39964971 |4.35      |
+|5             |443485020|48.27     |
+|6             |25724013 |2.8       |
+|9             |4498042  |0.49      |
+|17            |926118   |0.1       |
+|64            |345212   |0.04      |
+|65            |77997    |0.01      |
+|66            |28524    |0.0       |
++--------------+---------+----------+
+2025-11-05 13:43:31,554 | INFO | project_logger | ============< Analyze Distribution >============
+2025-11-05 13:43:31,561 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 56
+
+Aggregated Spark task metrics:
+numTasks => 1170
+successful tasks => 1170
+speculative tasks => 0
+taskDuration => 473282 (7.9 min)
+schedulerDelayTime => 4504 (5 s)
+executorRunTime => 461037 (7.7 min)
+executorCpuTime => 51915 (52 s)
+executorDeserializeTime => 7735 (8 s)
+executorDeserializeCpuTime => 2962 (3 s)
+resultSerializationTime => 6 (6 ms)
+jvmGCTime => 4298 (4 s)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 14 (14 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 6779 (6.6 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 1407865416
+recordsRead => 918695042
+bytesRead => 158501651 (151.2 MB)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 6096
+shuffleTotalBlocksFetched => 1168
+shuffleLocalBlocksFetched => 179
+shuffleRemoteBlocksFetched => 989
+shuffleTotalBytesRead => 354381 (346.1 KB)
+shuffleLocalBytesRead => 53112 (51.9 KB)
+shuffleRemoteBytesRead => 301269 (294.2 KB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 354381 (346.1 KB)
+shuffleRecordsWritten => 6096
+2025-11-05 13:43:31,561 | INFO | project_logger | =====================================================
+2025-11-05 13:43:31,561 | INFO | project_logger | Analyszing Distribution of Target Variable: Classification completed in 10.055 seconds

@@ -1,0 +1,465 @@
+2025-11-12 16:26:17,196 | INFO | project_logger | ==============< Program Parameters >===============
+2025-11-12 16:26:17,196 | INFO | project_logger | - Fraction of Data= 1
+2025-11-12 16:26:17,197 | INFO | project_logger | - Executor Memory= 8g
+2025-11-12 16:26:17,197 | INFO | project_logger | - Driver Memory= 6g
+2025-11-12 16:26:17,197 | INFO | project_logger | - Number of Executor= 24
+2025-11-12 16:26:17,197 | INFO | project_logger | - Number of cores= 2
+2025-11-12 16:26:17,197 | INFO | project_logger | =================================================
+2025-11-12 16:26:17,198 | INFO | project_logger | Loading training data
+2025-11-12 16:26:45,343 | INFO | project_logger | Total Files:
+2025-11-12 16:26:45,344 | INFO | project_logger | 80000
+2025-11-12 16:26:45,344 | INFO | project_logger | Total Sample Files:
+2025-11-12 16:26:45,344 | INFO | project_logger | 800
+2025-11-12 16:26:49,857 | INFO | project_logger | Loading test data
+2025-11-12 16:26:53,133 | INFO | project_logger | Total Files:
+2025-11-12 16:26:53,134 | INFO | project_logger | 10000
+2025-11-12 16:26:53,134 | INFO | project_logger | Total Sample Files:
+2025-11-12 16:26:53,134 | INFO | project_logger | 100
+2025-11-12 16:26:53,905 | INFO | project_logger | Loading val data
+2025-11-12 16:26:57,301 | INFO | project_logger | Total Files:
+2025-11-12 16:26:57,301 | INFO | project_logger | 10000
+2025-11-12 16:26:57,301 | INFO | project_logger | Total Sample Files:
+2025-11-12 16:26:57,301 | INFO | project_logger | 100
+2025-11-12 16:26:58,025 | INFO | project_logger | READING FILE completed in 40.827 seconds
+2025-11-12 16:26:58,065 | INFO | project_logger | SplitXYZ takes 0.028197364999869023
+2025-11-12 16:26:58,113 | INFO | project_logger | ReMapClasses takes 0.04752088999885018
+2025-11-12 16:26:58,162 | INFO | project_logger | SpectralIndices takes 0.049351618999935454
+2025-11-12 16:26:58,853 | INFO | project_logger | SplitXYZ takes 0.01703119100056938
+2025-11-12 16:26:58,878 | INFO | project_logger | ReMapClasses takes 0.024923644999944372
+2025-11-12 16:26:58,920 | INFO | project_logger | SpectralIndices takes 0.041738789001101395
+2025-11-12 16:26:58,949 | INFO | project_logger | FITTING AND APPLYING FEATURE TRANSFORMATION PIPELINE completed in 0.913 seconds
+2025-11-12 16:27:03,481 | INFO | project_logger | SAVED PREPROCESS PIPELINE IN S3 completed in 4.531 seconds
+2025-11-12 16:27:03,481 | INFO | project_logger | Feature engineering completed successfully!
+2025-11-12 16:27:03,481 | INFO | project_logger | Hyperparameter tuning started!
+2025-11-12 16:27:03,503 | INFO | project_logger | SplitXYZ takes 0.02162562899866316
+2025-11-12 16:27:03,539 | INFO | project_logger | ReMapClasses takes 0.03628713599937328
+2025-11-12 16:27:03,565 | INFO | project_logger | SpectralIndices takes 0.02559448800093378
+2025-11-12 16:44:48,907 | INFO | project_logger | TRAIN RANDOM FOREST + CROSS VALIDATION completed in 1065.287 seconds
+2025-11-12 16:45:21,532 | INFO | project_logger | =========== CV RF MODEL RESULTS ===========
+2025-11-12 16:45:21,533 | INFO | project_logger | Validation Accuracy: 0.7918
+2025-11-12 16:45:21,533 | INFO | project_logger | Train Accuracy: 0.8198
+2025-11-12 16:45:21,533 | INFO | project_logger | Test Accuracy: 0.7879
+2025-11-12 16:45:21,533 | INFO | project_logger | Best numTrees: 20
+2025-11-12 16:45:21,533 | INFO | project_logger | Best maxDepth: 10
+2025-11-12 16:45:21,533 | INFO | project_logger | Feature Importances:
+2025-11-12 16:45:21,648 | INFO | project_logger | X: 0.0367
+2025-11-12 16:45:21,648 | INFO | project_logger | Y: 0.0316
+2025-11-12 16:45:21,648 | INFO | project_logger | Z: 0.0609
+2025-11-12 16:45:21,648 | INFO | project_logger | Red: 0.2455
+2025-11-12 16:45:21,649 | INFO | project_logger | Green: 0.1014
+2025-11-12 16:45:21,649 | INFO | project_logger | Blue: 0.0138
+2025-11-12 16:45:21,649 | INFO | project_logger | Infrared: 0.0210
+2025-11-12 16:45:21,649 | INFO | project_logger | NDVI: 0.2416
+2025-11-12 16:45:21,649 | INFO | project_logger | Brightness: 0.0810
+2025-11-12 16:45:21,649 | INFO | project_logger | Intensity: 0.1665
+2025-11-12 16:45:21,649 | INFO | project_logger | ==========================================
+2025-11-12 16:45:21,649 | INFO | project_logger | Hyperparameter tuning completed successfully!
+2025-11-12 16:45:26,098 | INFO | project_logger | SAVE MODEL completed in 4.449 seconds
+2025-11-12 16:45:26,098 | INFO | project_logger | ENTIRE WORKFLOW completed in 1148.899 seconds
+2025-11-12 16:45:26,098 | INFO | project_logger | ============< Entire Workflow TaskMetrics >============
+2025-11-12 16:45:26,295 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 42
+
+Aggregated Spark task metrics:
+numTasks => 15374
+successful tasks => 14602
+speculative tasks => 791
+taskDuration => 27302593 (7.6 h)
+schedulerDelayTime => 132833 (2.2 min)
+executorRunTime => 26857281 (7.5 h)
+executorCpuTime => 21452356 (6.0 h)
+executorDeserializeTime => 311616 (5.2 min)
+executorDeserializeCpuTime => 128407 (2.1 min)
+resultSerializationTime => 863 (0.9 s)
+jvmGCTime => 733763 (12 min)
+shuffleFetchWaitTime => 1920 (2 s)
+shuffleWriteTime => 2611 (3 s)
+gettingResultTime => 0 (0 ms)
+resultSize => 91609 (89.5 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 74083017702
+recordsRead => 4250982664
+bytesRead => 1240344930615 (1155.2 GB)
+recordsWritten => 25920
+bytesWritten => 1132645 (1106.1 KB)
+shuffleRecordsRead => 7173926
+shuffleTotalBlocksFetched => 229963
+shuffleLocalBlocksFetched => 23027
+shuffleRemoteBlocksFetched => 206936
+shuffleTotalBytesRead => 4002429663 (3.7 GB)
+shuffleLocalBytesRead => 404443838 (385.7 MB)
+shuffleRemoteBytesRead => 3597985825 (3.4 GB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 3969938663 (3.7 GB)
+shuffleRecordsWritten => 7104738
+2025-11-12 16:45:26,296 | INFO | project_logger | ============< Entire Workflow StageMetrics >============
+2025-11-12 16:45:26,396 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 42
+
+Aggregated Spark stage metrics:
+numStages => 328
+numTasks => 14602
+elapsedTime => 1119332 (19 min)
+stageDuration => 1075196 (18 min)
+executorRunTime => 26524758 (7.4 h)
+executorCpuTime => 21459627 (6.0 h)
+executorDeserializeTime => 311616 (5.2 min)
+executorDeserializeCpuTime => 135877 (2.3 min)
+resultSerializationTime => 863 (0.9 s)
+jvmGCTime => 721829 (12 min)
+shuffleFetchWaitTime => 1920 (2 s)
+shuffleWriteTime => 4256 (4 s)
+resultSize => 4469512 (4.3 MB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 74077646766
+recordsRead => 4243563508
+bytesRead => 1238218334045 (1153.2 GB)
+recordsWritten => 25920
+bytesWritten => 1132645 (1106.1 KB)
+shuffleRecordsRead => 7148544
+shuffleTotalBlocksFetched => 229669
+shuffleLocalBlocksFetched => 23011
+shuffleRemoteBlocksFetched => 206658
+shuffleTotalBytesRead => 3989817456 (3.7 GB)
+shuffleLocalBytesRead => 403808268 (385.1 MB)
+shuffleRemoteBytesRead => 3586009188 (3.3 GB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 3969938663 (3.7 GB)
+shuffleRecordsWritten => 7104738
+
+Average number of active tasks => 23.7
+
+Stages and their duration:
+Stage 0 duration => 2086 (2 s)
+Stage 1 duration => 335 (0.3 s)
+Stage 2 duration => 163 (0.2 s)
+Stage 3 duration => 318 (0.3 s)
+Stage 4 duration => 143 (0.1 s)
+Stage 5 duration => 378 (0.4 s)
+Stage 6 duration => 1021 (1 s)
+Stage 7 duration => 961 (1.0 s)
+Stage 8 duration => 906 (0.9 s)
+Stage 9 duration => 924 (0.9 s)
+Stage 10 duration => 456 (0.5 s)
+Stage 11 duration => 11153 (11 s)
+Stage 12 duration => 344 (0.3 s)
+Stage 14 duration => 127 (0.1 s)
+Stage 15 duration => 195 (0.2 s)
+Stage 16 duration => 1047 (1 s)
+Stage 17 duration => 757 (0.8 s)
+Stage 18 duration => 198 (0.2 s)
+Stage 19 duration => 3459 (3 s)
+Stage 20 duration => 153 (0.2 s)
+Stage 21 duration => 1404 (1 s)
+Stage 22 duration => 88 (88 ms)
+Stage 23 duration => 2100 (2 s)
+Stage 24 duration => 68 (68 ms)
+Stage 25 duration => 1555 (2 s)
+Stage 26 duration => 58 (58 ms)
+Stage 27 duration => 1962 (2 s)
+Stage 28 duration => 82 (82 ms)
+Stage 29 duration => 8640 (9 s)
+Stage 30 duration => 3202 (3 s)
+Stage 31 duration => 21 (21 ms)
+Stage 32 duration => 130 (0.1 s)
+Stage 34 duration => 32 (32 ms)
+Stage 35 duration => 21 (21 ms)
+Stage 36 duration => 518 (0.5 s)
+Stage 37 duration => 621 (0.6 s)
+Stage 38 duration => 88 (88 ms)
+Stage 39 duration => 4040 (4 s)
+Stage 40 duration => 120 (0.1 s)
+Stage 41 duration => 1967 (2 s)
+Stage 42 duration => 35 (35 ms)
+Stage 43 duration => 1730 (2 s)
+Stage 44 duration => 66 (66 ms)
+Stage 45 duration => 1907 (2 s)
+Stage 46 duration => 39 (39 ms)
+Stage 47 duration => 1972 (2 s)
+Stage 48 duration => 45 (45 ms)
+Stage 49 duration => 2398 (2 s)
+Stage 50 duration => 58 (58 ms)
+Stage 51 duration => 2565 (3 s)
+Stage 52 duration => 51 (51 ms)
+Stage 53 duration => 2371 (2 s)
+Stage 54 duration => 156 (0.2 s)
+Stage 55 duration => 4051 (4 s)
+Stage 56 duration => 225 (0.2 s)
+Stage 57 duration => 4851 (5 s)
+Stage 58 duration => 159 (0.2 s)
+Stage 59 duration => 3378 (3 s)
+Stage 60 duration => 27 (27 ms)
+Stage 61 duration => 54 (54 ms)
+Stage 63 duration => 35 (35 ms)
+Stage 64 duration => 21 (21 ms)
+Stage 65 duration => 621 (0.6 s)
+Stage 66 duration => 575 (0.6 s)
+Stage 67 duration => 26 (26 ms)
+Stage 68 duration => 5461 (5 s)
+Stage 69 duration => 26 (26 ms)
+Stage 70 duration => 2710 (3 s)
+Stage 71 duration => 36 (36 ms)
+Stage 72 duration => 3041 (3 s)
+Stage 73 duration => 27 (27 ms)
+Stage 74 duration => 6693 (7 s)
+Stage 75 duration => 27 (27 ms)
+Stage 76 duration => 6907 (7 s)
+Stage 77 duration => 33 (33 ms)
+Stage 78 duration => 4370 (4 s)
+Stage 79 duration => 35 (35 ms)
+Stage 80 duration => 49 (49 ms)
+Stage 82 duration => 43 (43 ms)
+Stage 83 duration => 18 (18 ms)
+Stage 84 duration => 539 (0.5 s)
+Stage 85 duration => 537 (0.5 s)
+Stage 86 duration => 29 (29 ms)
+Stage 87 duration => 5485 (5 s)
+Stage 88 duration => 20 (20 ms)
+Stage 89 duration => 3018 (3 s)
+Stage 90 duration => 21 (21 ms)
+Stage 91 duration => 3404 (3 s)
+Stage 92 duration => 23 (23 ms)
+Stage 93 duration => 7990 (8 s)
+Stage 94 duration => 51 (51 ms)
+Stage 95 duration => 7628 (8 s)
+Stage 96 duration => 63 (63 ms)
+Stage 97 duration => 8217 (8 s)
+Stage 98 duration => 40 (40 ms)
+Stage 99 duration => 7911 (8 s)
+Stage 100 duration => 65 (65 ms)
+Stage 101 duration => 9642 (10 s)
+Stage 102 duration => 165 (0.2 s)
+Stage 103 duration => 9785 (10 s)
+Stage 104 duration => 388 (0.4 s)
+Stage 105 duration => 10698 (11 s)
+Stage 106 duration => 393 (0.4 s)
+Stage 107 duration => 5555 (6 s)
+Stage 108 duration => 21 (21 ms)
+Stage 109 duration => 62 (62 ms)
+Stage 111 duration => 47 (47 ms)
+Stage 112 duration => 17 (17 ms)
+Stage 113 duration => 613 (0.6 s)
+Stage 114 duration => 601 (0.6 s)
+Stage 115 duration => 29 (29 ms)
+Stage 116 duration => 8214 (8 s)
+Stage 117 duration => 25 (25 ms)
+Stage 118 duration => 4429 (4 s)
+Stage 119 duration => 21 (21 ms)
+Stage 120 duration => 6558 (7 s)
+Stage 121 duration => 22 (22 ms)
+Stage 122 duration => 11248 (11 s)
+Stage 123 duration => 58 (58 ms)
+Stage 124 duration => 11775 (12 s)
+Stage 125 duration => 155 (0.2 s)
+Stage 126 duration => 6141 (6 s)
+Stage 127 duration => 46 (46 ms)
+Stage 128 duration => 59 (59 ms)
+Stage 130 duration => 22 (22 ms)
+Stage 131 duration => 16 (16 ms)
+Stage 132 duration => 578 (0.6 s)
+Stage 133 duration => 698 (0.7 s)
+Stage 134 duration => 32 (32 ms)
+Stage 135 duration => 7296 (7 s)
+Stage 136 duration => 37 (37 ms)
+Stage 137 duration => 6029 (6 s)
+Stage 138 duration => 21 (21 ms)
+Stage 139 duration => 4845 (5 s)
+Stage 140 duration => 152 (0.2 s)
+Stage 141 duration => 11475 (11 s)
+Stage 142 duration => 27 (27 ms)
+Stage 143 duration => 11453 (11 s)
+Stage 144 duration => 95 (95 ms)
+Stage 145 duration => 12752 (13 s)
+Stage 146 duration => 48 (48 ms)
+Stage 147 duration => 14921 (15 s)
+Stage 148 duration => 249 (0.2 s)
+Stage 149 duration => 13586 (14 s)
+Stage 150 duration => 196 (0.2 s)
+Stage 151 duration => 18410 (18 s)
+Stage 152 duration => 285 (0.3 s)
+Stage 153 duration => 17970 (18 s)
+Stage 154 duration => 1059 (1 s)
+Stage 155 duration => 11892 (12 s)
+Stage 156 duration => 38 (38 ms)
+Stage 157 duration => 11730 (12 s)
+Stage 158 duration => 172 (0.2 s)
+Stage 160 duration => 65 (65 ms)
+Stage 161 duration => 26 (26 ms)
+Stage 162 duration => 618 (0.6 s)
+Stage 163 duration => 658 (0.7 s)
+Stage 164 duration => 51 (51 ms)
+Stage 165 duration => 3806 (4 s)
+Stage 166 duration => 25 (25 ms)
+Stage 167 duration => 5815 (6 s)
+Stage 168 duration => 217 (0.2 s)
+Stage 169 duration => 1749 (2 s)
+Stage 170 duration => 63 (63 ms)
+Stage 171 duration => 4256 (4 s)
+Stage 172 duration => 159 (0.2 s)
+Stage 173 duration => 6909 (7 s)
+Stage 174 duration => 59 (59 ms)
+Stage 175 duration => 8795 (9 s)
+Stage 176 duration => 6258 (6 s)
+Stage 177 duration => 37 (37 ms)
+Stage 178 duration => 118 (0.1 s)
+Stage 180 duration => 45 (45 ms)
+Stage 181 duration => 16 (16 ms)
+Stage 182 duration => 1004 (1 s)
+Stage 183 duration => 1020 (1 s)
+Stage 184 duration => 42 (42 ms)
+Stage 185 duration => 5685 (6 s)
+Stage 186 duration => 37 (37 ms)
+Stage 187 duration => 3147 (3 s)
+Stage 188 duration => 196 (0.2 s)
+Stage 189 duration => 6951 (7 s)
+Stage 190 duration => 34 (34 ms)
+Stage 191 duration => 4596 (5 s)
+Stage 192 duration => 74 (74 ms)
+Stage 193 duration => 4555 (5 s)
+Stage 194 duration => 61 (61 ms)
+Stage 195 duration => 4200 (4 s)
+Stage 196 duration => 53 (53 ms)
+Stage 197 duration => 4536 (5 s)
+Stage 198 duration => 197 (0.2 s)
+Stage 199 duration => 9543 (10 s)
+Stage 200 duration => 203 (0.2 s)
+Stage 201 duration => 6848 (7 s)
+Stage 202 duration => 198 (0.2 s)
+Stage 203 duration => 8159 (8 s)
+Stage 204 duration => 336 (0.3 s)
+Stage 205 duration => 4123 (4 s)
+Stage 206 duration => 16 (16 ms)
+Stage 207 duration => 55 (55 ms)
+Stage 209 duration => 10 (10 ms)
+Stage 210 duration => 15 (15 ms)
+Stage 211 duration => 539 (0.5 s)
+Stage 212 duration => 667 (0.7 s)
+Stage 213 duration => 45 (45 ms)
+Stage 214 duration => 6672 (7 s)
+Stage 215 duration => 18 (18 ms)
+Stage 216 duration => 3142 (3 s)
+Stage 217 duration => 30 (30 ms)
+Stage 218 duration => 3635 (4 s)
+Stage 219 duration => 22 (22 ms)
+Stage 220 duration => 7864 (8 s)
+Stage 221 duration => 60 (60 ms)
+Stage 222 duration => 7228 (7 s)
+Stage 223 duration => 30 (30 ms)
+Stage 224 duration => 3949 (4 s)
+Stage 225 duration => 15 (15 ms)
+Stage 226 duration => 73 (73 ms)
+Stage 228 duration => 37 (37 ms)
+Stage 229 duration => 17 (17 ms)
+Stage 230 duration => 632 (0.6 s)
+Stage 231 duration => 892 (0.9 s)
+Stage 232 duration => 27 (27 ms)
+Stage 233 duration => 7637 (8 s)
+Stage 234 duration => 41 (41 ms)
+Stage 235 duration => 9197 (9 s)
+Stage 236 duration => 21 (21 ms)
+Stage 237 duration => 5632 (6 s)
+Stage 238 duration => 29 (29 ms)
+Stage 239 duration => 13242 (13 s)
+Stage 240 duration => 53 (53 ms)
+Stage 241 duration => 7866 (8 s)
+Stage 242 duration => 29 (29 ms)
+Stage 243 duration => 8945 (9 s)
+Stage 244 duration => 86 (86 ms)
+Stage 245 duration => 10044 (10 s)
+Stage 246 duration => 117 (0.1 s)
+Stage 247 duration => 11682 (12 s)
+Stage 248 duration => 193 (0.2 s)
+Stage 249 duration => 12976 (13 s)
+Stage 250 duration => 350 (0.4 s)
+Stage 251 duration => 10969 (11 s)
+Stage 252 duration => 360 (0.4 s)
+Stage 253 duration => 6766 (7 s)
+Stage 254 duration => 30 (30 ms)
+Stage 255 duration => 260 (0.3 s)
+Stage 257 duration => 125 (0.1 s)
+Stage 258 duration => 58 (58 ms)
+Stage 259 duration => 1457 (1 s)
+Stage 260 duration => 1213 (1 s)
+Stage 261 duration => 93 (93 ms)
+Stage 262 duration => 9549 (10 s)
+Stage 263 duration => 18 (18 ms)
+Stage 264 duration => 4664 (5 s)
+Stage 265 duration => 25 (25 ms)
+Stage 266 duration => 8029 (8 s)
+Stage 267 duration => 60 (60 ms)
+Stage 268 duration => 12874 (13 s)
+Stage 269 duration => 227 (0.2 s)
+Stage 270 duration => 13211 (13 s)
+Stage 271 duration => 64 (64 ms)
+Stage 272 duration => 6326 (6 s)
+Stage 273 duration => 37 (37 ms)
+Stage 274 duration => 76 (76 ms)
+Stage 276 duration => 58 (58 ms)
+Stage 277 duration => 23 (23 ms)
+Stage 278 duration => 678 (0.7 s)
+Stage 279 duration => 824 (0.8 s)
+Stage 280 duration => 29 (29 ms)
+Stage 281 duration => 14990 (15 s)
+Stage 282 duration => 59 (59 ms)
+Stage 283 duration => 6482 (6 s)
+Stage 284 duration => 23 (23 ms)
+Stage 285 duration => 13712 (14 s)
+Stage 286 duration => 33 (33 ms)
+Stage 287 duration => 10945 (11 s)
+Stage 288 duration => 50 (50 ms)
+Stage 289 duration => 11956 (12 s)
+Stage 290 duration => 87 (87 ms)
+Stage 291 duration => 12134 (12 s)
+Stage 292 duration => 54 (54 ms)
+Stage 293 duration => 12978 (13 s)
+Stage 294 duration => 61 (61 ms)
+Stage 295 duration => 13486 (13 s)
+Stage 296 duration => 207 (0.2 s)
+Stage 297 duration => 15292 (15 s)
+Stage 298 duration => 488 (0.5 s)
+Stage 299 duration => 16536 (17 s)
+Stage 300 duration => 931 (0.9 s)
+Stage 301 duration => 15165 (15 s)
+Stage 302 duration => 54 (54 ms)
+Stage 303 duration => 849 (0.8 s)
+Stage 305 duration => 18 (18 ms)
+Stage 306 duration => 306 (0.3 s)
+Stage 307 duration => 7144 (7 s)
+Stage 308 duration => 12651 (13 s)
+Stage 309 duration => 70 (70 ms)
+Stage 310 duration => 19734 (20 s)
+Stage 311 duration => 55 (55 ms)
+Stage 312 duration => 7232 (7 s)
+Stage 313 duration => 27 (27 ms)
+Stage 314 duration => 9757 (10 s)
+Stage 315 duration => 42 (42 ms)
+Stage 316 duration => 16557 (17 s)
+Stage 317 duration => 27 (27 ms)
+Stage 318 duration => 17893 (18 s)
+Stage 319 duration => 107 (0.1 s)
+Stage 320 duration => 17811 (18 s)
+Stage 321 duration => 102 (0.1 s)
+Stage 322 duration => 19448 (19 s)
+Stage 323 duration => 170 (0.2 s)
+Stage 324 duration => 24296 (24 s)
+Stage 325 duration => 566 (0.6 s)
+Stage 326 duration => 24643 (25 s)
+Stage 327 duration => 332 (0.3 s)
+Stage 328 duration => 20609 (21 s)
+Stage 329 duration => 505 (0.5 s)
+Stage 330 duration => 4065 (4 s)
+Stage 331 duration => 23 (23 ms)
+Stage 332 duration => 23447 (23 s)
+Stage 333 duration => 28 (28 ms)
+Stage 334 duration => 3821 (4 s)
+Stage 335 duration => 22 (22 ms)
+Stage 336 duration => 1037 (1 s)
+Stage 337 duration => 39 (39 ms)
+Stage 339 duration => 616 (0.6 s)
+Stage 340 duration => 440 (0.4 s)
+Stage 342 duration => 883 (0.9 s)
+
+End of LogType:stdout
+***********************************************************************

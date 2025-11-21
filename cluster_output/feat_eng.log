@@ -1,0 +1,691 @@
+2025-11-05 15:38:22,954 | INFO | project_logger | Transformation fitting completed in 0.001 seconds
+2025-11-05 15:38:22,954 | INFO | project_logger | ============< Transformation fitting save in s3 >============
+2025-11-05 15:38:22,958 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 16
+
+Aggregated Spark task metrics:
+numTasks => 0
+successful tasks => 0
+speculative tasks => 0
+taskDuration => 0 (0 ms)
+schedulerDelayTime => 0 (0 ms)
+executorRunTime => 0 (0 ms)
+executorCpuTime => 0 (0 ms)
+executorDeserializeTime => 0 (0 ms)
+executorDeserializeCpuTime => 0 (0 ms)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 0 (0 ms)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 0 (0 Bytes)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 0
+bytesRead => 0 (0 Bytes)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 15:38:22,960 | INFO | project_logger | =====================================================
+2025-11-05 15:38:22,962 | INFO | project_logger | ========= APPLYING TRANSFORMATION IN TRAIN DATASETS =============
+2025-11-05 15:38:23,072 | INFO | project_logger | ==== SEPERATED XYZ TO X, Y, Z COLUMNS ====
+2025-11-05 15:38:23,072 | INFO | project_logger | SPLITTING XYZ COLUMNS completed in 0.107 seconds
+2025-11-05 15:38:23,072 | INFO | project_logger | SEPERATED XYZ TO X, Y, Z COLUMNS
+2025-11-05 15:38:23,077 | INFO | project_logger | New Schema:
+root
+ |-- xyz: array (nullable = true)
+ |    |-- element: double (containsNull = true)
+ |-- Intensity: integer (nullable = true)
+ |-- ReturnNumber: short (nullable = true)
+ |-- NumberOfReturns: short (nullable = true)
+ |-- ScanDirectionFlag: short (nullable = true)
+ |-- EdgeOfFlightLine: short (nullable = true)
+ |-- Classification: short (nullable = true)
+ |-- Synthetic: short (nullable = true)
+ |-- KeyPoint: short (nullable = true)
+ |-- Withheld: short (nullable = true)
+ |-- Overlap: short (nullable = true)
+ |-- ScanAngleRank: float (nullable = true)
+ |-- UserData: short (nullable = true)
+ |-- PointSourceId: integer (nullable = true)
+ |-- GpsTime: double (nullable = true)
+ |-- ScanChannel: short (nullable = true)
+ |-- Red: integer (nullable = true)
+ |-- Green: integer (nullable = true)
+ |-- Blue: integer (nullable = true)
+ |-- Infrared: integer (nullable = true)
+ |-- wkb: binary (nullable = true)
+ |-- X: double (nullable = true)
+ |-- Y: double (nullable = true)
+ |-- Z: double (nullable = true)
+
+2025-11-05 15:38:23,150 | INFO | project_logger | ============< Remap Classification >============
+2025-11-05 15:38:23,151 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 16
+
+Aggregated Spark task metrics:
+numTasks => 0
+successful tasks => 0
+speculative tasks => 0
+taskDuration => 0 (0 ms)
+schedulerDelayTime => 0 (0 ms)
+executorRunTime => 0 (0 ms)
+executorCpuTime => 0 (0 ms)
+executorDeserializeTime => 0 (0 ms)
+executorDeserializeCpuTime => 0 (0 ms)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 0 (0 ms)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 0 (0 Bytes)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 0
+bytesRead => 0 (0 Bytes)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 15:38:23,154 | INFO | project_logger | =====================================================
+2025-11-05 15:38:23,157 | INFO | project_logger | Remap Classification completed in 0.079 seconds
+2025-11-05 15:41:14,167 | INFO | project_logger | ============< Z Normalization >============
+2025-11-05 15:41:14,212 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 16
+
+Aggregated Spark task metrics:
+numTasks => 4682
+successful tasks => 4682
+speculative tasks => 0
+taskDuration => 2673733 (45 min)
+schedulerDelayTime => 17296 (17 s)
+executorRunTime => 2646287 (44 min)
+executorCpuTime => 974964 (16 min)
+executorDeserializeTime => 10032 (10 s)
+executorDeserializeCpuTime => 6476 (6 s)
+resultSerializationTime => 118 (0.1 s)
+jvmGCTime => 21806 (22 s)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 457 (0.5 s)
+gettingResultTime => 0 (0 ms)
+resultSize => 4465 (4.4 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 7377216550
+bytesRead => 71453922116 (66.5 GB)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 4681
+shuffleTotalBlocksFetched => 4681
+shuffleLocalBlocksFetched => 2342
+shuffleRemoteBlocksFetched => 2339
+shuffleTotalBytesRead => 257299 (251.3 KB)
+shuffleLocalBytesRead => 128735 (125.7 KB)
+shuffleRemoteBytesRead => 128564 (125.6 KB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 257299 (251.3 KB)
+shuffleRecordsWritten => 4681
+2025-11-05 15:41:14,212 | INFO | project_logger | =====================================================
+2025-11-05 15:41:14,212 | INFO | project_logger | Adding Norm Z completed in 171.053 seconds
+2025-11-05 15:41:14,298 | INFO | project_logger | ============< Computing Indices >============
+2025-11-05 15:41:14,299 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 16
+
+Aggregated Spark task metrics:
+numTasks => 0
+successful tasks => 0
+speculative tasks => 0
+taskDuration => 0 (0 ms)
+schedulerDelayTime => 0 (0 ms)
+executorRunTime => 0 (0 ms)
+executorCpuTime => 0 (0 ms)
+executorDeserializeTime => 0 (0 ms)
+executorDeserializeCpuTime => 0 (0 ms)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 0 (0 ms)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 0 (0 Bytes)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 0
+bytesRead => 0 (0 Bytes)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 15:41:14,301 | INFO | project_logger | =====================================================
+2025-11-05 15:41:14,303 | INFO | project_logger | ADDING SPECTRAL INDICES COLUMNS completed in 0.088 seconds
+2025-11-05 15:41:14,306 | INFO | project_logger | =======Train sample after transformation========
+
+2025-11-05 15:41:17,573 | INFO | project_logger | +-----------------+-----------+------------------+-----+-----+-----+--------+--------------------+--------------------+------------------+---------+--------------+
+|                X|          Y|             NormZ|  Red|Green| Blue|Infrared|                NDVI|                 GNR|        Brightness|Intensity|Classification|
++-----------------+-----------+------------------+-----+-----+-----+--------+--------------------+--------------------+------------------+---------+--------------+
+|       440903.948|6427461.097|            32.137|55296|51456|46080|   20736|-0.45454545454545453|-0.03597122302158273|           50944.0|      496|             5|
+|       440904.371|6427461.143|            32.165|55040|50944|45824|   20992| -0.4478114478114478|-0.03864734299516908|50602.666666666664|      462|             5|
+|       440904.179|6427460.599|            32.165|55040|50944|45824|   20992| -0.4478114478114478|-0.03864734299516908|50602.666666666664|      476|             5|
+|       736000.003| 6332465.22|          1148.724|18176|23040|21760|   40192| 0.37719298245614036| 0.11801242236024845|           20992.0|      737|             3|
+|       736000.022|6332466.565|          1151.464|15360|18432|18176|   35328|  0.3939393939393939| 0.09090909090909091|17322.666666666668|     1752|             3|
+|       736000.001|6332466.602|          1152.746|15360|18432|18176|   35072| 0.39086294416243655| 0.09090909090909091|17322.666666666668|      958|             3|
+|       736000.017|6332468.308|           1153.04|15872|19968|19968|   34048|  0.3641025641025641| 0.11428571428571428|18602.666666666668|     1656|             3|
+|         736000.0|6332470.809|          1126.295|13056|15360|17664|   27904|              0.3625| 0.08108108108108109|           15360.0|      887|             3|
+|       736000.018|6332470.069|          1145.542|13312|15872|17664|   27904| 0.35403726708074534| 0.08771929824561403|           15616.0|      584|             3|
+|       736000.023|6332469.932|          1148.972|12544|14848|15104|   27904|   0.379746835443038| 0.08411214953271028|14165.333333333334|      342|             3|
+|       736000.008|6332469.877|1152.2359999999999|12544|14848|15104|   27904|   0.379746835443038| 0.08411214953271028|14165.333333333334|     1703|             3|
+|736000.0160000001|6332471.366|          1143.814|13824|16384|18944|   28160| 0.34146341463414637|  0.0847457627118644|           16384.0|      888|             3|
+|       736000.031|6332471.255|          1145.293|13824|16384|18944|   28160| 0.34146341463414637|  0.0847457627118644|           16384.0|      462|             3|
+|       736000.031|6332471.218|           1146.47|13824|16384|18944|   28160| 0.34146341463414637|  0.0847457627118644|           16384.0|      566|             3|
+|       736000.032|6332471.067|          1150.719|13824|16384|18944|   28160| 0.34146341463414637|  0.0847457627118644|           16384.0|     1283|             3|
+|736000.0260000001| 6332473.38|          1125.523|16128|19712|19456|   28672|                0.28|                 0.1|           18432.0|     1069|             2|
+|       736000.023|6332472.674|          1146.219|11776|13824|15104|   25856|  0.3741496598639456|                0.08|           13568.0|      890|             3|
+|       736000.005|6332474.594|          1143.873|25600|30720|25856|   33792| 0.13793103448275862| 0.09090909090909091|           27392.0|      587|             3|
+|       736000.002|6332474.559|          1145.098|25600|30720|25856|   33792| 0.13793103448275862| 0.09090909090909091|           27392.0|      225|             3|
+|       736000.032|6332474.438|          1145.283|25600|30720|25856|   33792| 0.13793103448275862| 0.09090909090909091|           27392.0|      444|             3|
++-----------------+-----------+------------------+-----+-----+-----+--------+--------------------+--------------------+------------------+---------+--------------+
+only showing top 20 rows
+2025-11-05 15:41:17,573 | INFO | project_logger | Train data transformation completed in 174.608 seconds
+2025-11-05 15:41:17,573 | INFO | project_logger | ========= SAVE TRAIN DATASETS IN S3 =============
+2025-11-05 16:06:13,040 | INFO | project_logger | Feature-engineered parquet written to s3a://ubs-homes/erasmus/rabina/fractal/train
+2025-11-05 16:06:13,041 | INFO | project_logger |  Save transformed train data completed in 1495.465 seconds
+2025-11-05 16:06:13,041 | INFO | project_logger | ============< Train data transformation and save in s3 >============
+2025-11-05 16:06:13,068 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 48
+
+Aggregated Spark task metrics:
+numTasks => 4682
+successful tasks => 4682
+speculative tasks => 0
+taskDuration => 70314021 (19.5 h)
+schedulerDelayTime => 21527 (22 s)
+executorRunTime => 70185273 (19.5 h)
+executorCpuTime => 19914845 (5.5 h)
+executorDeserializeTime => 107151 (1.8 min)
+executorDeserializeCpuTime => 65675 (1.1 min)
+resultSerializationTime => 70 (70 ms)
+jvmGCTime => 1399098 (23 min)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 5051 (4.9 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 7377220649
+bytesRead => 111981140908 (104.3 GB)
+recordsWritten => 7377216550
+bytesWritten => 160344102518 (149.3 GB)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 16:06:13,068 | INFO | project_logger | =====================================================
+2025-11-05 16:06:13,068 | INFO | project_logger | ========= SAVE TEST DATASETS IN S3 =============
+2025-11-05 16:06:13,090 | INFO | project_logger | ==== SEPERATED XYZ TO X, Y, Z COLUMNS ====
+2025-11-05 16:06:13,090 | INFO | project_logger | SPLITTING XYZ COLUMNS completed in 0.019 seconds
+2025-11-05 16:06:13,093 | INFO | project_logger | SEPERATED XYZ TO X, Y, Z COLUMNS
+2025-11-05 16:06:13,095 | INFO | project_logger | New Schema:
+root
+ |-- xyz: array (nullable = true)
+ |    |-- element: double (containsNull = true)
+ |-- Intensity: integer (nullable = true)
+ |-- ReturnNumber: short (nullable = true)
+ |-- NumberOfReturns: short (nullable = true)
+ |-- ScanDirectionFlag: short (nullable = true)
+ |-- EdgeOfFlightLine: short (nullable = true)
+ |-- Classification: short (nullable = true)
+ |-- Synthetic: short (nullable = true)
+ |-- KeyPoint: short (nullable = true)
+ |-- Withheld: short (nullable = true)
+ |-- Overlap: short (nullable = true)
+ |-- ScanAngleRank: float (nullable = true)
+ |-- UserData: short (nullable = true)
+ |-- PointSourceId: integer (nullable = true)
+ |-- GpsTime: double (nullable = true)
+ |-- ScanChannel: short (nullable = true)
+ |-- Red: integer (nullable = true)
+ |-- Green: integer (nullable = true)
+ |-- Blue: integer (nullable = true)
+ |-- Infrared: integer (nullable = true)
+ |-- wkb: binary (nullable = true)
+ |-- X: double (nullable = true)
+ |-- Y: double (nullable = true)
+ |-- Z: double (nullable = true)
+
+2025-11-05 16:06:13,126 | INFO | project_logger | ============< Remap Classification >============
+2025-11-05 16:06:13,127 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 48
+
+Aggregated Spark task metrics:
+numTasks => 0
+successful tasks => 0
+speculative tasks => 0
+taskDuration => 0 (0 ms)
+schedulerDelayTime => 0 (0 ms)
+executorRunTime => 0 (0 ms)
+executorCpuTime => 0 (0 ms)
+executorDeserializeTime => 0 (0 ms)
+executorDeserializeCpuTime => 0 (0 ms)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 0 (0 ms)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 0 (0 Bytes)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 0
+bytesRead => 0 (0 Bytes)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 16:06:13,129 | INFO | project_logger | =====================================================
+2025-11-05 16:06:13,132 | INFO | project_logger | Remap Classification completed in 0.034 seconds
+2025-11-05 16:06:21,541 | INFO | project_logger | ============< Z Normalization >============
+2025-11-05 16:06:21,543 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 52
+
+Aggregated Spark task metrics:
+numTasks => 606
+successful tasks => 606
+speculative tasks => 0
+taskDuration => 391690 (6.5 min)
+schedulerDelayTime => 2181 (2 s)
+executorRunTime => 384385 (6.4 min)
+executorCpuTime => 146770 (2.4 min)
+executorDeserializeTime => 5105 (5 s)
+executorDeserializeCpuTime => 1962 (2 s)
+resultSerializationTime => 19 (19 ms)
+jvmGCTime => 2776 (3 s)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 146 (0.1 s)
+gettingResultTime => 0 (0 ms)
+resultSize => 4508 (4.4 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 966566612
+bytesRead => 9711334767 (9.0 GB)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 605
+shuffleTotalBlocksFetched => 605
+shuffleLocalBlocksFetched => 96
+shuffleRemoteBlocksFetched => 509
+shuffleTotalBytesRead => 33260 (32.5 KB)
+shuffleLocalBytesRead => 5280 (5.2 KB)
+shuffleRemoteBytesRead => 27980 (27.3 KB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 33260 (32.5 KB)
+shuffleRecordsWritten => 605
+2025-11-05 16:06:21,544 | INFO | project_logger | =====================================================
+2025-11-05 16:06:21,544 | INFO | project_logger | Adding Norm Z completed in 8.410 seconds
+2025-11-05 16:06:21,597 | INFO | project_logger | ============< Computing Indices >============
+2025-11-05 16:06:21,598 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 52
+
+Aggregated Spark task metrics:
+numTasks => 0
+successful tasks => 0
+speculative tasks => 0
+taskDuration => 0 (0 ms)
+schedulerDelayTime => 0 (0 ms)
+executorRunTime => 0 (0 ms)
+executorCpuTime => 0 (0 ms)
+executorDeserializeTime => 0 (0 ms)
+executorDeserializeCpuTime => 0 (0 ms)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 0 (0 ms)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 0 (0 Bytes)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 0
+bytesRead => 0 (0 Bytes)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 16:06:21,601 | INFO | project_logger | =====================================================
+2025-11-05 16:06:21,603 | INFO | project_logger | ADDING SPECTRAL INDICES COLUMNS completed in 0.056 seconds
+2025-11-05 16:06:21,606 | INFO | project_logger | =======Test sample after transformation========
+
+2025-11-05 16:06:22,151 | INFO | project_logger | +-----------------+-----------------+------------------+-----+-----+-----+--------+-------------------+-------------------+------------------+---------+--------------+
+|                X|                Y|             NormZ|  Red|Green| Blue|Infrared|               NDVI|                GNR|        Brightness|Intensity|Classification|
++-----------------+-----------------+------------------+-----+-----+-----+--------+-------------------+-------------------+------------------+---------+--------------+
+|       438200.075|      6394400.678|            40.771|18944|22016|20992|    1536|              -0.85|              0.075|20650.666666666668|     1213|             3|
+|       438200.276|      6394400.184|            41.375|18944|21760|20992|    1792|-0.8271604938271605|0.06918238993710692|20565.333333333332|      749|             3|
+|       438200.378|      6394400.602|            40.999|18944|22016|20992|    1536|              -0.85|              0.075|20650.666666666668|     1162|             3|
+|       438200.011|      6394400.506| 40.93300000000001|18944|22016|20992|    1792|-0.8271604938271605|              0.075|20650.666666666668|     1732|             3|
+|       438200.426|       6394400.59| 40.92100000000001|18944|22016|20992|    1536|              -0.85|              0.075|20650.666666666668|     1246|             3|
+|       946550.106|      6565850.005|          1165.579|16384|21760|15872|   30464| 0.3005464480874317|0.14093959731543623|18005.333333333332|     1076|             2|
+|       946550.666|      6565850.115|          1176.261|19712|26624|21504|   34304|0.27014218009478674|0.14917127071823205|22613.333333333332|      509|             3|
+|       946550.442|      6565850.175|1176.2569999999998|21504|28416|23040|   35840|               0.25|0.13846153846153847|           24320.0|     1491|             3|
+|       946550.248|      6565850.229|          1176.115|17664|24064|18176|   32000|0.28865979381443296|0.15337423312883436|           19968.0|      605|             3|
+|       946550.915|      6565850.063|          1173.906|22528|30208|25088|   37632|  0.251063829787234|0.14563106796116504|25941.333333333332|     1485|             3|
+|       946550.713|6565850.117000001|           1173.87|19712|26624|21504|   34304|0.27014218009478674|0.14917127071823205|22613.333333333332|      929|             3|
+|       946550.536|      6565850.166|           1173.79|21504|28416|23040|   35840|               0.25|0.13846153846153847|           24320.0|      679|             3|
+|         946551.1|      6565850.025|1171.9199999999998|21248|28416|24064|   36608|0.26548672566371684|0.14432989690721648|           24576.0|     1315|             3|
+|       946550.991|      6565850.057|          1171.509|22528|30208|25088|   37632|  0.251063829787234|0.14563106796116504|25941.333333333332|     1007|             3|
+|       946550.346|      6565850.223|           1172.82|17664|24064|18176|   32000|0.28865979381443296|0.15337423312883436|           19968.0|      468|             3|
+|946550.7000000001|      6565850.135|          1171.645|19712|26624|21504|   34304|0.27014218009478674|0.14917127071823205|22613.333333333332|      847|             3|
+|       946550.932|      6565850.077|1170.8709999999999|22528|30208|25088|   37632|  0.251063829787234|0.14563106796116504|25941.333333333332|     1490|             3|
+|       946550.753|      6565850.126|          1170.778|19712|26624|21504|   34304|0.27014218009478674|0.14917127071823205|22613.333333333332|     1006|             3|
+|       946550.828|      6565850.112|          1169.839|22528|30208|25088|   37632|  0.251063829787234|0.14563106796116504|25941.333333333332|      326|             3|
+|        946550.48|      6565850.204|1170.1609999999998|21760|28928|24320|   37632| 0.2672413793103448| 0.1414141414141414|25002.666666666668|      577|             3|
++-----------------+-----------------+------------------+-----+-----+-----+--------+-------------------+-------------------+------------------+---------+--------------+
+only showing top 20 rows
+2025-11-05 16:06:22,151 | INFO | project_logger | Test data transformation completed in 9.080 seconds
+2025-11-05 16:08:53,208 | INFO | project_logger | Feature-engineered parquet written to DataFrame[X: double, Y: double, NormZ: double, Red: int, Green: int, Blue: int, Infrared: int, NDVI: double, GNR: double, Brightness: double, Intensity: int, Classification: int]
+2025-11-05 16:08:53,209 | INFO | project_logger |  Save transformed test data completed in 151.057 seconds
+2025-11-05 16:08:53,209 | INFO | project_logger | ============< Test data transformation and save in s3 >============
+2025-11-05 16:08:53,211 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 64
+
+Aggregated Spark task metrics:
+numTasks => 606
+successful tasks => 606
+speculative tasks => 0
+taskDuration => 9379237 (2.6 h)
+schedulerDelayTime => 3533 (4 s)
+executorRunTime => 9348785 (2.6 h)
+executorCpuTime => 2597563 (43 min)
+executorDeserializeTime => 26844 (27 s)
+executorDeserializeCpuTime => 11143 (11 s)
+resultSerializationTime => 75 (75 ms)
+jvmGCTime => 285125 (4.8 min)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 4987 (4.9 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 966570713
+bytesRead => 14985864394 (14.0 GB)
+recordsWritten => 966566612
+bytesWritten => 20953327261 (19.5 GB)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 16:08:53,212 | INFO | project_logger | =====================================================
+2025-11-05 16:08:53,215 | INFO | project_logger | ========= SAVE VAL DATASETS IN S3 =============
+2025-11-05 16:08:53,233 | INFO | project_logger | ==== SEPERATED XYZ TO X, Y, Z COLUMNS ====
+2025-11-05 16:08:53,233 | INFO | project_logger | SPLITTING XYZ COLUMNS completed in 0.016 seconds
+2025-11-05 16:08:53,236 | INFO | project_logger | SEPERATED XYZ TO X, Y, Z COLUMNS
+2025-11-05 16:08:53,240 | INFO | project_logger | New Schema:
+root
+ |-- xyz: array (nullable = true)
+ |    |-- element: double (containsNull = true)
+ |-- Intensity: integer (nullable = true)
+ |-- ReturnNumber: short (nullable = true)
+ |-- NumberOfReturns: short (nullable = true)
+ |-- ScanDirectionFlag: short (nullable = true)
+ |-- EdgeOfFlightLine: short (nullable = true)
+ |-- Classification: short (nullable = true)
+ |-- Synthetic: short (nullable = true)
+ |-- KeyPoint: short (nullable = true)
+ |-- Withheld: short (nullable = true)
+ |-- Overlap: short (nullable = true)
+ |-- ScanAngleRank: float (nullable = true)
+ |-- UserData: short (nullable = true)
+ |-- PointSourceId: integer (nullable = true)
+ |-- GpsTime: double (nullable = true)
+ |-- ScanChannel: short (nullable = true)
+ |-- Red: integer (nullable = true)
+ |-- Green: integer (nullable = true)
+ |-- Blue: integer (nullable = true)
+ |-- Infrared: integer (nullable = true)
+ |-- wkb: binary (nullable = true)
+ |-- X: double (nullable = true)
+ |-- Y: double (nullable = true)
+ |-- Z: double (nullable = true)
+
+2025-11-05 16:08:53,272 | INFO | project_logger | ============< Remap Classification >============
+2025-11-05 16:08:53,273 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 64
+
+Aggregated Spark task metrics:
+numTasks => 0
+successful tasks => 0
+speculative tasks => 0
+taskDuration => 0 (0 ms)
+schedulerDelayTime => 0 (0 ms)
+executorRunTime => 0 (0 ms)
+executorCpuTime => 0 (0 ms)
+executorDeserializeTime => 0 (0 ms)
+executorDeserializeCpuTime => 0 (0 ms)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 0 (0 ms)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 0 (0 Bytes)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 0
+bytesRead => 0 (0 Bytes)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 16:08:53,276 | INFO | project_logger | =====================================================
+2025-11-05 16:08:53,278 | INFO | project_logger | Remap Classification completed in 0.036 seconds
+2025-11-05 16:08:59,900 | INFO | project_logger | ============< Z Normalization >============
+2025-11-05 16:08:59,902 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 64
+
+Aggregated Spark task metrics:
+numTasks => 585
+successful tasks => 585
+speculative tasks => 0
+taskDuration => 369406 (6.2 min)
+schedulerDelayTime => 2231 (2 s)
+executorRunTime => 365622 (6.1 min)
+executorCpuTime => 129340 (2.2 min)
+executorDeserializeTime => 1550 (2 s)
+executorDeserializeCpuTime => 869 (0.9 s)
+resultSerializationTime => 3 (3 ms)
+jvmGCTime => 3864 (4 s)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 66 (66 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 4508 (4.4 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 918684966
+bytesRead => 8828583791 (8.2 GB)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 584
+shuffleTotalBlocksFetched => 584
+shuffleLocalBlocksFetched => 69
+shuffleRemoteBlocksFetched => 515
+shuffleTotalBytesRead => 32099 (31.3 KB)
+shuffleLocalBytesRead => 3789 (3.7 KB)
+shuffleRemoteBytesRead => 28310 (27.6 KB)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 32099 (31.3 KB)
+shuffleRecordsWritten => 584
+2025-11-05 16:08:59,903 | INFO | project_logger | =====================================================
+2025-11-05 16:08:59,903 | INFO | project_logger | Adding Norm Z completed in 6.622 seconds
+2025-11-05 16:08:59,950 | INFO | project_logger | ============< Computing Indices >============
+2025-11-05 16:08:59,951 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 64
+
+Aggregated Spark task metrics:
+numTasks => 0
+successful tasks => 0
+speculative tasks => 0
+taskDuration => 0 (0 ms)
+schedulerDelayTime => 0 (0 ms)
+executorRunTime => 0 (0 ms)
+executorCpuTime => 0 (0 ms)
+executorDeserializeTime => 0 (0 ms)
+executorDeserializeCpuTime => 0 (0 ms)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 0 (0 ms)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 0 (0 Bytes)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 0
+bytesRead => 0 (0 Bytes)
+recordsWritten => 0
+bytesWritten => 0 (0 Bytes)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 16:08:59,955 | INFO | project_logger | =====================================================
+2025-11-05 16:08:59,959 | INFO | project_logger | ADDING SPECTRAL INDICES COLUMNS completed in 0.052 seconds
+2025-11-05 16:08:59,961 | INFO | project_logger | =======Val sample after transformation========
+
+2025-11-05 16:09:00,426 | INFO | project_logger | +----------+-----------+------------------+-----+-----+-----+--------+--------------------+--------------------+------------------+---------+--------------+
+|         X|          Y|             NormZ|  Red|Green| Blue|Infrared|                NDVI|                 GNR|        Brightness|Intensity|Classification|
++----------+-----------+------------------+-----+-----+-----+--------+--------------------+--------------------+------------------+---------+--------------+
+|438936.532|6427552.557|29.464000000000002|56320|52992|47360|   24576| -0.3924050632911392|-0.03044496487119438|           52224.0|      419|             5|
+| 438934.47|6427555.922|29.258000000000003|56576|53504|47360|   24576| -0.3943217665615142|-0.02790697674418...|           52480.0|      446|             5|
+| 438931.39|6427571.052|29.272000000000002|56320|53248|47104|   24576| -0.3924050632911392|-0.02803738317757...|           52224.0|      499|             5|
+|438927.792| 6427585.67|            29.274|56576|53504|47872|   24576| -0.3943217665615142|-0.02790697674418...|52650.666666666664|      520|             5|
+|438928.128|6427586.175|             29.32|56320|53248|47360|   24576| -0.3924050632911392|-0.02803738317757...|52309.333333333336|      617|             5|
+|438928.244|6427586.336|29.336000000000002|56576|53760|48128|   24576| -0.3943217665615142|-0.02552204176334...|52821.333333333336|      580|             5|
+| 438927.63|6427586.819|             29.54|56576|53248|47872|   24576| -0.3943217665615142|-0.03030303030303...|52565.333333333336|      496|             5|
+| 438926.07| 6427590.95|            29.244|56576|53504|47360|   23808|-0.40764331210191085|-0.02790697674418...|           52480.0|      418|             5|
+|438917.514| 6427583.11|29.330000000000002|56576|53760|47872|   24576| -0.3943217665615142|-0.02552204176334...|           52736.0|      434|             5|
+|438917.674| 6427582.31|             29.41|56576|53504|47360|   23808|-0.40764331210191085|-0.02790697674418...|           52480.0|      481|             5|
+| 438917.85|6427582.188|            29.396|56320|53504|47104|   23808| -0.4057507987220447|-0.02564102564102564|52309.333333333336|      605|             5|
+|438928.839|6427587.187|29.412000000000003|56576|53504|47872|   24576| -0.3943217665615142|-0.02790697674418...|52650.666666666664|      421|             5|
+|438929.544|6427587.264|29.298000000000002|56576|53504|47360|   24576| -0.3943217665615142|-0.02790697674418...|           52480.0|      541|             5|
+|438928.793|6427586.831|            29.422|56320|53248|47360|   24576| -0.3924050632911392|-0.02803738317757...|52309.333333333336|      427|             5|
+|479199.911|6418088.258|            44.336|11264|13056|14592|   15104| 0.14563106796116504| 0.07368421052631578|12970.666666666666|      366|             3|
+|479199.982|6418090.057|            45.104| 9984|12032|14336|   12032| 0.09302325581395349| 0.09302325581395349|12117.333333333334|      702|             3|
+|479199.673|6418090.755|            45.164|10240|12544|14848|   11008| 0.03614457831325301| 0.10112359550561797|           12544.0|      896|             3|
+|479199.669|6418090.387|            45.188| 9984|12032|14336|   11520| 0.07142857142857142| 0.09302325581395349|12117.333333333334|     1457|             3|
+|479199.614|6418089.684|             45.27| 9728|11776|13824|   11264| 0.07317073170731707| 0.09523809523809523|           11776.0|     1727|             3|
+|479199.346|6418090.897|            45.212| 9984|12288|14848|    8960|-0.05405405405405406| 0.10344827586206896|12373.333333333334|      385|             3|
++----------+-----------+------------------+-----+-----+-----+--------+--------------------+--------------------+------------------+---------+--------------+
+only showing top 20 rows
+2025-11-05 16:09:00,426 | INFO | project_logger | Val data transformation completed in 7.208 seconds
+2025-11-05 16:11:20,333 | INFO | project_logger | Feature-engineered parquet written to s3a://ubs-homes/erasmus/rabina/fractal/val
+2025-11-05 16:11:20,333 | INFO | project_logger |  Save transformed val data completed in 139.907 seconds
+2025-11-05 16:11:20,333 | INFO | project_logger | ============< Val data transformation and save in s3 >============
+2025-11-05 16:11:20,335 | INFO | project_logger | Scheduling mode = FIFO
+Spark Context default degree of parallelism = 64
+
+Aggregated Spark task metrics:
+numTasks => 585
+successful tasks => 585
+speculative tasks => 0
+taskDuration => 8752136 (2.4 h)
+schedulerDelayTime => 2838 (3 s)
+executorRunTime => 8738712 (2.4 h)
+executorCpuTime => 2463401 (41 min)
+executorDeserializeTime => 10586 (11 s)
+executorDeserializeCpuTime => 7661 (8 s)
+resultSerializationTime => 0 (0 ms)
+jvmGCTime => 189400 (3.2 min)
+shuffleFetchWaitTime => 0 (0 ms)
+shuffleWriteTime => 0 (0 ms)
+gettingResultTime => 0 (0 ms)
+resultSize => 4894 (4.8 KB)
+diskBytesSpilled => 0 (0 Bytes)
+memoryBytesSpilled => 0 (0 Bytes)
+peakExecutionMemory => 0
+recordsRead => 918684997
+bytesRead => 13880386708 (12.9 GB)
+recordsWritten => 918684966
+bytesWritten => 19878079141 (18.5 GB)
+shuffleRecordsRead => 0
+shuffleTotalBlocksFetched => 0
+shuffleLocalBlocksFetched => 0
+shuffleRemoteBlocksFetched => 0
+shuffleTotalBytesRead => 0 (0 Bytes)
+shuffleLocalBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesRead => 0 (0 Bytes)
+shuffleRemoteBytesReadToDisk => 0 (0 Bytes)
+shuffleBytesWritten => 0 (0 Bytes)
+shuffleRecordsWritten => 0
+2025-11-05 16:11:20,337 | INFO | project_logger | =====================================================

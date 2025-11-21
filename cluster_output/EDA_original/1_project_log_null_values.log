@@ -1,0 +1,104 @@
+2025-11-04 10:15:49,000 | INFO | project_logger | DATAFRAME SCHEMA:
+root
+ |-- xyz: array (nullable = true)
+ |    |-- element: double (containsNull = true)
+ |-- Intensity: integer (nullable = true)
+ |-- ReturnNumber: short (nullable = true)
+ |-- NumberOfReturns: short (nullable = true)
+ |-- ScanDirectionFlag: short (nullable = true)
+ |-- EdgeOfFlightLine: short (nullable = true)
+ |-- Classification: short (nullable = true)
+ |-- Synthetic: short (nullable = true)
+ |-- KeyPoint: short (nullable = true)
+ |-- Withheld: short (nullable = true)
+ |-- Overlap: short (nullable = true)
+ |-- ScanAngleRank: float (nullable = true)
+ |-- UserData: short (nullable = true)
+ |-- PointSourceId: integer (nullable = true)
+ |-- GpsTime: double (nullable = true)
+ |-- ScanChannel: short (nullable = true)
+ |-- Red: integer (nullable = true)
+ |-- Green: integer (nullable = true)
+ |-- Blue: integer (nullable = true)
+ |-- Infrared: integer (nullable = true)
+ |-- wkb: binary (nullable = true)
+
+2025-11-04 10:15:53,554 | INFO | project_logger | +--------------------+---------+------------+---------------+-----------------+----------------+--------------+---------+--------+--------+-------+-------------+--------+-------------+--------------------+-----------+-----+-----+-----+--------+--------------------+
+|                 xyz|Intensity|ReturnNumber|NumberOfReturns|ScanDirectionFlag|EdgeOfFlightLine|Classification|Synthetic|KeyPoint|Withheld|Overlap|ScanAngleRank|UserData|PointSourceId|             GpsTime|ScanChannel|  Red|Green| Blue|Infrared|                 wkb|
++--------------------+---------+------------+---------------+-----------------+----------------+--------------+---------+--------+--------+-------+-------------+--------+-------------+--------------------+-----------+-----+-----+-----+--------+--------------------+
+|[440903.948, 6427...|      496|           1|              1|                0|               0|             9|        0|       0|       0|      0|      -13.998|       0|            6|  3.07338073236095E8|          0|55296|51456|46080|   20736|[01 E9 03 00 00 1...|
+|[440904.371, 6427...|      462|           1|              1|                0|               0|             9|        0|       0|       0|      0|      -13.998|       0|            6| 3.073380732427619E8|          0|55040|50944|45824|   20992|[01 E9 03 00 00 8...|
+|[440904.179, 6427...|      476|           1|              1|                0|               0|             9|        0|       0|       0|      0|      -13.998|       0|            6|3.0733807324943006E8|          0|55040|50944|45824|   20992|[01 E9 03 00 00 A...|
+|[736000.003, 6332...|      737|           3|              3|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207864979446E8|          3|18176|23040|21760|   40192|[01 E9 03 00 00 4...|
+|[736000.022, 6332...|     1752|           1|              1|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207865487224E8|          3|15360|18432|18176|   35328|[01 E9 03 00 00 8...|
+|[736000.001, 6332...|      958|           1|              2|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786548746E8|          3|15360|18432|18176|   35072|[01 E9 03 00 00 6...|
+|[736000.017, 6332...|     1656|           1|              2|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786599466E8|          3|15872|19968|19968|   34048|[01 E9 03 00 00 5...|
+|[736000.0, 633247...|      887|           4|              4|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|3.0726207866496485E8|          3|13056|15360|17664|   27904|[01 E9 03 00 00 0...|
+|[736000.018, 6332...|      584|           4|              4|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786650035E8|          3|13312|15872|17664|   27904|[01 E9 03 00 00 C...|
+|[736000.023, 6332...|      342|           2|              2|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600| 3.072620786650106E8|          3|12544|14848|15104|   27904|[01 E9 03 00 00 F...|
+|[736000.008, 6332...|     1703|           1|              1|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|  3.07262078665017E8|          3|12544|14848|15104|   27904|[01 E9 03 00 00 7...|
+|[736000.016000000...|      888|           3|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|  3.07262078670073E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 E...|
+|[736000.031, 6332...|      462|           4|              4|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207867007625E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 6...|
+|[736000.031, 6332...|      566|           3|              4|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207867007864E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 6...|
+|[736000.032, 6332...|     1283|           1|              3|                1|               0|             5|        0|       0|       0|      0|       28.002|       7|          600|3.0726207867008734E8|          3|13824|16384|18944|   28160|[01 E9 03 00 00 D...|
+|[736000.026000000...|     1069|           4|              4|                1|               0|             2|        0|       0|       0|      0|         27.0|       7|          600|3.0726207867510915E8|          3|16128|19712|19456|   28672|[01 E9 03 00 00 3...|
+|[736000.023, 6332...|      890|           2|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|3.0726207867515016E8|          3|11776|13824|15104|   25856|[01 E9 03 00 00 F...|
+|[736000.005, 6332...|      587|           3|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600|3.0726207868021643E8|          3|25600|30720|25856|   33792|[01 E9 03 00 00 2...|
+|[736000.002, 6332...|      225|           2|              4|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600| 3.072620786802189E8|          3|25600|30720|25856|   33792|[01 E9 03 00 00 D...|
+|[736000.032, 6332...|      444|           2|              3|                1|               0|             5|        0|       0|       0|      0|         27.0|       7|          600| 3.072620786802197E8|          3|25600|30720|25856|   33792|[01 E9 03 00 00 D...|
++--------------------+---------+------------+---------------+-----------------+----------------+--------------+---------+--------+--------+-------+-------------+--------+-------------+--------------------+-----------+-----+-----+-----+--------+--------------------+
+only showing top 20 rows
+2025-11-04 10:15:53,554 | INFO | project_logger | None
+2025-11-04 10:15:53,555 | INFO | project_logger | ========= APPLYING TRANSFORMATION IN TRAIN DATASETS =============
+2025-11-04 10:21:12,439 | INFO | project_logger | NULL/NaN count computation completed in 318.799 seconds
+2025-11-04 10:21:12,440 | INFO | project_logger | Table of NULL/NaN count in datasets:
+Column Name         Null Count
+------------------------------
+xyz                      0
+Intensity                0
+ReturnNumber             0
+NumberOfReturns          0
+ScanDirectionFlag        0
+EdgeOfFlightLine         0
+Classification           0
+Synthetic                0
+KeyPoint                 0
+Withheld                 0
+Overlap                  0
+ScanAngleRank            0
+UserData                 0
+PointSourceId            0
+GpsTime                  0
+ScanChannel              0
+Red                      0
+Green                    0
+Blue                     0
+Infrared                 0
+wkb                      0
+
+2025-11-04 10:23:38,420 | INFO | project_logger | Dropped 0 rows
+2025-11-04 10:23:40,581 | INFO | project_logger | Dataframe schema after checking null values:
+root
+ |-- xyz: array (nullable = false)
+ |    |-- element: double (containsNull = true)
+ |-- Intensity: integer (nullable = false)
+ |-- ReturnNumber: short (nullable = false)
+ |-- NumberOfReturns: short (nullable = false)
+ |-- ScanDirectionFlag: short (nullable = false)
+ |-- EdgeOfFlightLine: short (nullable = false)
+ |-- Classification: short (nullable = false)
+ |-- Synthetic: short (nullable = false)
+ |-- KeyPoint: short (nullable = false)
+ |-- Withheld: short (nullable = false)
+ |-- Overlap: short (nullable = false)
+ |-- ScanAngleRank: float (nullable = false)
+ |-- UserData: short (nullable = false)
+ |-- PointSourceId: integer (nullable = false)
+ |-- GpsTime: double (nullable = false)
+ |-- ScanChannel: short (nullable = false)
+ |-- Red: integer (nullable = false)
+ |-- Green: integer (nullable = false)
+ |-- Blue: integer (nullable = false)
+ |-- Infrared: integer (nullable = false)
+ |-- wkb: binary (nullable = false)
+
