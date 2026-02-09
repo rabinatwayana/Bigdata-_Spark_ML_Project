@@ -22,26 +22,23 @@ For local debugging and testing, the pipeline supports **sampling small subsets*
 
 ## Project Structure
 
+```
+Bigdata_Distributed_ML_Project/
+│
+├── cluster/
+│   └── (Cluster deployment configs / scripts)
+│
+├── cluster_output/
+│   └── (Output artifacts generated on cluster runs)
+│
 ├── data/
-│ └──  sample_train.parquet # Local test data (small subset)
-
-├── spark_ml.py # Main pipeline script
-
-├── notebooks/
-│ ├── eda_notebook.ipynb # Optional notebook for exploratory analysis
-│ └── feature_analysis.ipynb
-
-├── utils/
-│ ├── data_loader.py # Handles S3 and local reads
-│ ├── eda_utils.py # EDA and schema exploration tools
-│ ├── ml_pipeline.py # Model training, evaluation, saving
-│ └── visualization.py # Optional: plotting utilities
-
-├── requirements.txt
-├── README.md
-└── .gitignore
-
----
+│   └── s3/                 # Reference / placeholder for S3 data paths
+│
+├── local/                  # Local test / sample data
+│
+├── .gitignore              # Files to ignore in Git
+└── README.md               # Project documentation
+```
 
 ## Workflow Overview
 
@@ -101,5 +98,13 @@ rf = RandomForestClassifier(labelCol="label", featuresCol="features", numTrees=1
 model = rf.fit(train_data)
 ```
 
-### TO BE UPDATED ................
+### Results
+
+To quantify the scalability characteristics of our pipeline, speedup factors relative to the 8-executor baseline configuration are computed and plotted as shown in Figure 3. For the 10% dataset, the speedup progressionachieved with 8 executors (1.00x baseline), 16 executors (2.05x), 24 executors (3.23x), and 30 executors (2.40x). The sub-linear speedup pattern is consistent with Amdahl's Law, which predicts that the achievable speedup is limited by the serial fraction of the computation. 
+
+<img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/b2e351a1-a8fe-458d-ab73-f5e47a96f126" />
+
+
+It demonstrates strong scaling up to 24 executors across all workloads, followed by significant performance degradation at 30 executors attributable to shared cluster resource contention. Furthermore, we examined weak scaling behavior by analyzing how execution time changed when both data volume and computational resources were increased proportionally. When data increased from 1% to 10% (10x growth) for 8 executors, execution time increased by a factor of 4.73 (from 5.5 to 26 minutes). This super-linear relationship indicates that data volume has a more significant impact on execution time than computational resources can compensate for, likely due to increased shuffle operations, memory pressure, and garbage collection overhead at larger data scales. From the experiment, it can be concluded that larger datasets benefit more from parallel processing.
+
 
